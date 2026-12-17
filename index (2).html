@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nidhi | Portfolio</title>
+
+  <!-- Google Fonts: Playfair Display (headings) + Nunito (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Nidhi</a>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="role">Student &amp; Aspiring Web Developer</p>
+        <h1>Hello, my name is Nidhi</h1>
+        <p class="intro">I enjoy learning how software and websites work, and I turn ideas into small working projects.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-solid" href="#projects">Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="blob">
+          <img src="images/profile.png" alt="Profile picture showing the letter N on a grey and beige background" width="320" height="320">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="about-text">Hello! I am Nidhi, a student who enjoys learning how software and websites work. I have been studying Java and I am now exploring HTML to build my own web pages. I like solving problems, learning new tools and turning ideas into small working projects.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML5</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Java</li>
+          <li>Problem Solving</li>
+          <li>Git &amp; GitHub</li>
+          <li>Teamwork</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="thumb">
+              <img src="images/1.png" alt="Grey and beige thumbnail for the Hostel Hub project" width="300" height="180">
+            </div>
+            <div class="card-body">
+              <h3>Hostel Hub</h3>
+              <p>A web app that helps students find, compare and book hostel rooms in one place.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="thumb">
+              <img src="images/project2.png" alt="Grey and beige thumbnail for the Weather App project" width="300" height="180">
+            </div>
+            <div class="card-body">
+              <h3>Weather App</h3>
+              <p>A small app that shows the current weather for a city entered by the user.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="thumb">
+              <img src="images/image.png" alt="Grey and beige thumbnail for the Airbnb Clone project" width="300" height="180">
+            </div>
+            <div class="card-body">
+              <h3>Airbnb Clone</h3>
+              <p>A property-rental site where hosts list stays and guests search, view details and make bookings.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Nidhi. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
